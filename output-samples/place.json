@@ -1,0 +1,66 @@
+{
+  "place": {
+    "title": "Katz's Delicatessen",
+    "place_id": "ChIJCar0f49ZwokR6ozLV-dHNTE",
+    "data_id": "0x89c2598f7ff4aa09:0x313547e757cb8cea",
+    "data_cid": "3545819340560108778",
+    "rank": null,
+    "rating": 4.5,
+    "reviews_count": 57092,
+    "price_level": "$30–40",
+    "type": "Deli",
+    "types": [
+      "Deli",
+      "American restaurant",
+      "Jewish restaurant",
+      "Restaurant",
+      "Sandwich shop"
+    ],
+    "type_ids": [],
+    "extensions": [
+      {
+        "accessibility": [
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible restroom",
+          "Wheelchair accessible seating",
+          "Wheelchair accessible parking lot"
+        ]
+      }
+    ],
+    "address": "Katz's Delicatessen, 205 E Houston St, New York, NY 10002",
+    "phone": "(212) 254-2246",
+    "website": "katzsdelicatessen.com",
+    "gps_coordinates": {
+      "lat": 40.722232999999996,
+      "lng": -73.98742899999999
+    },
+    "open_state": "Open · Closes 11 PM",
+    "hours": "8 AM–11 PM",
+    "operating_hours": {
+      "monday": "8 AM–11 PM",
+      "tuesday": "8 AM–11 PM",
+      "wednesday": "8 AM–11 PM",
+      "thursday": "8 AM–11 PM",
+      "friday": "8 AM–11:30 PM",
+      "saturday": "Open 24 hours",
+      "sunday": "12 AM–11 PM"
+    },
+    "description": "Iconic Jewish deli for classic eats",
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6mTOdKO8lxOQ4Cd793GbliMnIt_gZulxQUzkMpotorwUTsnIgFC1s25e_MEmM3fJ9YIJnkkl2WAdRtYfdMAA52rJ7rKtMaZlUj4rZ20MVA105KOtuYr8mZAqMFaHgX6ta9pox=w400-h300-k-no",
+    "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6mTOdKO8lxOQ4Cd793GbliMnIt_gZulxQUzkMpotorwUTsnIgFC1s25e_MEmM3fJ9YIJnkkl2WAdRtYfdMAA52rJ7rKtMaZlUj4rZ20MVA105KOtuYr8mZAqMFaHgX6ta9pox=w4032-h3024-k-no",
+    "google_maps_url": "https://maps.google.com/?cid=3545819340560108778",
+    "reviews_link": null,
+    "photos_link": null,
+    "posts_link": null,
+    "service_options": null,
+    "provider_id": "/m/03tx_h",
+    "rating_breakdown": {},
+    "order_online_urls": [],
+    "unsupported_extensions": [],
+    "popular_times": null,
+    "photos": [
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLc6mTOdKO8lxOQ4Cd793GbliMnIt_gZulxQUzkMpotorwUTsnIgFC1s25e_MEmM3fJ9YIJnkkl2WAdRtYfdMAA52rJ7rKtMaZlUj4rZ20MVA105KOtuYr8mZAqMFaHgX6ta9pox=w800-h600-k-no",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLea03v_RjInvScyfl4bd-f93n45A3nRC_KNfMBpUCyMiutHYYFkaFMLr1pXEHLG6Kh5UjOTzeaxSH9eNos9kCeIGqgBKIh7Eiu5qgf2Mcp1Nf31DyVeei_T-0-1xO-PgzjEhjGTBg=w800-h600-k-no"
+    ]
+  }
+}

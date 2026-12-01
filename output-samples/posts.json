@@ -1,0 +1,65 @@
+{
+  "location_details": {
+    "name": "Hilton Garden Inn New York/Times Square Central",
+    "logo": "https://lh5.googleusercontent.com/-kApyMUvVbNk/AAAAAAAAAAI/AAAAAAAAAAA/9YSPhNTCq3g/s44-p-k-no-ns-nd/photo.jpg"
+  },
+  "post_data": [
+    {
+      "description": "There&#39;s always a warm welcome waiting for you here. Whether it&#39;s your first visit or a…",
+      "date": "Nov 23, 2026",
+      "image": null,
+      "link": null
+    },
+    {
+      "description": "A little holiday magic is taking over New York City! 🚂\n\nThe beloved seasonal train displa…",
+      "date": "Nov 21, 2026",
+      "image": null,
+      "link": null
+    },
+    {
+      "description": "A great day in the city deserves a great meal to go with it. 🍽️\n\nWhether you&#39;re starting your…",
+      "date": "Nov 18, 2026",
+      "image": null,
+      "link": null
+    },
+    {
+      "description": "The perfect holiday find might be waiting just around the corner! 🎁\n\n@bryantparknyc…",
+      "date": "Nov 16, 2026",
+      "image": null,
+      "link": null
+    },
+    {
+      "description": "Wake up to the energy of New York City. From the first cup of coffee to a full day of explorin…",
+      "date": "Nov 14, 2026",
+      "image": null,
+      "link": null
+    },
+    {
+      "description": "Today, we extend our heartfelt gratitude to all veterans, past and present, who have serve…",
+      "date": "Nov 11, 2026",
+      "image": null,
+      "link": null
+    },
+    {
+      "description": "A productive meeting deserves the right setting. 🏙\n\nHost your next team meeting, client…",
+      "date": "Nov 9, 2026",
+      "image": null,
+      "link": null
+    },
+    {
+      "description": ". The rooms are standard HGI but having a fridge and a microwave in a hotel in NYC is a great benefit.",
+      "date": "Sep 27, 2026",
+      "image": null,
+      "link": null
+    }
+  ],
+  "has_updates": false,
+  "merchant_description": null,
+  "pagination": {
+    "current": 1,
+    "next": null,
+    "total_results": null,
+    "total_pages": null,
+    "page_no": {}
+  }
+}
