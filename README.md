@@ -473,8 +473,10 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 ## Related scrapers
 
+- [Google Maps Reviews Scraper API](https://github.com/scrape-badger/google-maps-reviews-scraper): Every review of a place, sorted and paginated
 - [Google SERP API](https://github.com/scrape-badger/google-serp-api): Organic results, ads, AI Overviews, People Also Ask and knowledge graph
-- [Google AI Mode Scraper API](https://github.com/scrape-badger/google-ai-mode-scraper): Google AI Mode answers and AI Overviews with their cited sources
+- [Yelp Scraper API](https://github.com/scrape-badger/yelp-scraper): Ranked business search with ratings, categories, price and hours (US and Canada)
+- [Google Scraper API](https://github.com/scrape-badger/google-scraper-api): Every Google product we cover, with one example repo per product
 
 ## Learn more
 
