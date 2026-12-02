@@ -224,7 +224,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/reviews.mjs) · [cURL](examples/curl/reviews.sh) · [Output sample](output-samples/reviews.json) (7 KB)
+[Node.js](examples/nodejs/reviews.mjs) · [cURL](examples/curl/reviews.sh) · [Output sample](output-samples/reviews.json) (9 KB)
 
 ### Get place photos
 
@@ -287,7 +287,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/posts.mjs) · [cURL](examples/curl/posts.sh) · [Output sample](output-samples/posts.json) (2 KB)
+[Node.js](examples/nodejs/posts.mjs) · [cURL](examples/curl/posts.sh) · [Output sample](output-samples/posts.json) (1 KB)
 
 ## Example output
 
@@ -303,7 +303,7 @@ A real response from `GET /v1/google/maps/search`, trimmed to the first items of
       "data_cid": "4280570365733019477",
       "rank": 1,
       "rating": 4.4,
-      "reviews_count": 27827,
+      "reviews_count": 27830,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [

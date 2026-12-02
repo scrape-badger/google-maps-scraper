@@ -7,7 +7,7 @@
       "data_cid": "4280570365733019477",
       "rank": 1,
       "rating": 4.4,
-      "reviews_count": 27827,
+      "reviews_count": 27830,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
@@ -53,11 +53,114 @@
       "service_options": null
     },
     {
+      "title": "Prince Street Pizza",
+      "place_id": "ChIJ6xvs94VZwokRnT1D2lX2OTw",
+      "data_id": "0x89c25985f7ec1beb:0x3c39f655da433d9d",
+      "data_cid": "4339770564542676381",
+      "rank": 2,
+      "rating": 4.4,
+      "reviews_count": 9333,
+      "price_level": null,
+      "type": "Pizza restaurant",
+      "types": [
+        "Pizza restaurant"
+      ],
+      "type_ids": [],
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair accessible entrance",
+            "Wheelchair accessible parking lot",
+            "Wheelchair accessible restroom",
+            "Wheelchair accessible seating"
+          ]
+        }
+      ],
+      "address": "Prince Street Pizza, 27 Prince St, New York, NY 10012",
+      "phone": "+12129664100",
+      "website": "https://locations.princestreetpizza.com/new-york",
+      "gps_coordinates": {
+        "lat": 40.7230777,
+        "lng": -73.9945444
+      },
+      "open_state": "Open · Closes 3 AM",
+      "hours": "10 AM–3 AM",
+      "operating_hours": {
+        "monday": "10 AM–3 AM",
+        "tuesday": "10 AM–3 AM",
+        "wednesday": "10 AM–12 AM",
+        "thursday": "10 AM–5 AM",
+        "friday": "10 AM–5 AM",
+        "saturday": "10 AM–5 AM",
+        "sunday": "10 AM–3 AM"
+      },
+      "description": "Tiny slice shop",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdvt9XKlV6M6e49Szkn9wQVvaVmkisNfbXey1__K-NlRFDm-OLJpcbOYf7JFbMR6UbJKsipKryop1jG9Rdf8I2y9Qp9crZVj71TRrHCvCEYtI6H4Gtn6JSkkWXJXL60RQ-xl3B=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdvt9XKlV6M6e49Szkn9wQVvaVmkisNfbXey1__K-NlRFDm-OLJpcbOYf7JFbMR6UbJKsipKryop1jG9Rdf8I2y9Qp9crZVj71TRrHCvCEYtI6H4Gtn6JSkkWXJXL60RQ-xl3B=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=4339770564542676381",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ6xvs94VZwokRnT1D2lX2OTw&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "photos_link": null,
+      "posts_link": null,
+      "service_options": null
+    },
+    {
+      "title": "John's of Bleecker Street",
+      "place_id": "ChIJuW43oZNZwokRdE5tLzpuykE",
+      "data_id": "0x89c25993a1376eb9:0x41ca6e3a2f6d4e74",
+      "data_cid": "4740722753943719540",
+      "rank": 3,
+      "rating": 4.6,
+      "reviews_count": 8796,
+      "price_level": null,
+      "type": "Pizza restaurant",
+      "types": [
+        "Pizza restaurant",
+        "Pizza Takeout"
+      ],
+      "type_ids": [],
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair accessible entrance",
+            "Wheelchair accessible restroom",
+            "Wheelchair accessible seating",
+            "Wheelchair accessible parking lot"
+          ]
+        }
+      ],
+      "address": "John's of Bleecker Street, 278 Bleecker St, New York, NY 10014",
+      "phone": "+12122431680",
+      "website": "http://johnsofbleecker.com/",
+      "gps_coordinates": {
+        "lat": 40.7316187,
+        "lng": -74.00344679999999
+      },
+      "open_state": "Open · Closes 10 PM",
+      "hours": "11:30 AM–10 PM",
+      "operating_hours": {
+        "monday": "11:30 AM–10 PM",
+        "tuesday": "11:30 AM–10 PM",
+        "wednesday": "11:30 AM–10 PM",
+        "thursday": "11:30 AM–10 PM",
+        "friday": "11:30 AM–11 PM",
+        "saturday": "11:30 AM–11 PM",
+        "sunday": "11:30 AM–10 PM"
+      },
+      "description": "Old-school brick-oven pizza",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCIGn20pt5I-ImR_NwLVMusmkY_sTFR_xzzUyCxg_ZodB7R_7wQj80U33WJrKo3hmz2zFeT-yjEsgewRzP26uKBTo6Tt-4Zzc3YKryKp6vGKmHh2Rs2RLErJy7tx0jzcB5TDc=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCIGn20pt5I-ImR_NwLVMusmkY_sTFR_xzzUyCxg_ZodB7R_7wQj80U33WJrKo3hmz2zFeT-yjEsgewRzP26uKBTo6Tt-4Zzc3YKryKp6vGKmHh2Rs2RLErJy7tx0jzcB5TDc=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=4740722753943719540",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJuW43oZNZwokRdE5tLzpuykE&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "photos_link": null,
+      "posts_link": null,
+      "service_options": null
+    },
+    {
       "title": "NY Pizza Suprema",
       "place_id": "ChIJjaD94kFZwokR-20CXqlpy_4",
       "data_id": "0x89c25941e2fda08d:0xfecb69a95e026dfb",
       "data_cid": "18359884482053565947",
-      "rank": 2,
+      "rank": 4,
       "rating": 4.6,
       "reviews_count": 8928,
       "price_level": null,
@@ -105,222 +208,13 @@
       "service_options": null
     },
     {
-      "title": "Prince Street Pizza",
-      "place_id": "ChIJ6xvs94VZwokRnT1D2lX2OTw",
-      "data_id": "0x89c25985f7ec1beb:0x3c39f655da433d9d",
-      "data_cid": "4339770564542676381",
-      "rank": 3,
-      "rating": 4.4,
-      "reviews_count": 9331,
-      "price_level": null,
-      "type": "Pizza restaurant",
-      "types": [
-        "Pizza restaurant"
-      ],
-      "type_ids": [],
-      "extensions": [
-        {
-          "accessibility": [
-            "Wheelchair accessible entrance",
-            "Wheelchair accessible parking lot",
-            "Wheelchair accessible restroom",
-            "Wheelchair accessible seating"
-          ]
-        }
-      ],
-      "address": "Prince Street Pizza, 27 Prince St, New York, NY 10012",
-      "phone": "+12129664100",
-      "website": "https://locations.princestreetpizza.com/new-york",
-      "gps_coordinates": {
-        "lat": 40.7230777,
-        "lng": -73.9945444
-      },
-      "open_state": "Open · Closes 3 AM",
-      "hours": "10 AM–3 AM",
-      "operating_hours": {
-        "monday": "10 AM–3 AM",
-        "tuesday": "10 AM–3 AM",
-        "wednesday": "10 AM–12 AM",
-        "thursday": "10 AM–5 AM",
-        "friday": "10 AM–5 AM",
-        "saturday": "10 AM–5 AM",
-        "sunday": "10 AM–3 AM"
-      },
-      "description": "Tiny slice shop",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdvt9XKlV6M6e49Szkn9wQVvaVmkisNfbXey1__K-NlRFDm-OLJpcbOYf7JFbMR6UbJKsipKryop1jG9Rdf8I2y9Qp9crZVj71TRrHCvCEYtI6H4Gtn6JSkkWXJXL60RQ-xl3B=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdvt9XKlV6M6e49Szkn9wQVvaVmkisNfbXey1__K-NlRFDm-OLJpcbOYf7JFbMR6UbJKsipKryop1jG9Rdf8I2y9Qp9crZVj71TRrHCvCEYtI6H4Gtn6JSkkWXJXL60RQ-xl3B=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=4339770564542676381",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ6xvs94VZwokRnT1D2lX2OTw&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
-      "photos_link": null,
-      "posts_link": null,
-      "service_options": null
-    },
-    {
-      "title": "Rubirosa",
-      "place_id": "ChIJs8MdNo9ZwokRTPUHiArLC-o",
-      "data_id": "0x89c2598f361dc3b3:0xea0bcb0a8807f54c",
-      "data_cid": "16864796475711288652",
-      "rank": 4,
-      "rating": 4.7,
-      "reviews_count": 7899,
-      "price_level": null,
-      "type": "Pizza restaurant",
-      "types": [
-        "Pizza restaurant",
-        "Gluten-free restaurant",
-        "Pasta shop",
-        "Pizza Takeout"
-      ],
-      "type_ids": [],
-      "extensions": [
-        {
-          "accessibility": [
-            "Wheelchair accessible entrance",
-            "Wheelchair accessible restroom",
-            "Wheelchair accessible seating",
-            "Wheelchair accessible parking lot"
-          ]
-        }
-      ],
-      "address": "Rubirosa, 235 Mulberry St, New York, NY 10012",
-      "phone": "+12129650500",
-      "website": "https://www.rubirosanyc.com/",
-      "gps_coordinates": {
-        "lat": 40.722738299999996,
-        "lng": -73.9961347
-      },
-      "open_state": "Open · Closes 11 PM",
-      "hours": "11 AM–11 PM",
-      "operating_hours": {
-        "monday": "11 AM–11 PM",
-        "tuesday": "11 AM–11 PM",
-        "wednesday": "11 AM–11 PM",
-        "thursday": "11 AM–11 PM",
-        "friday": "11 AM–11 PM",
-        "saturday": "11 AM–11 PM",
-        "sunday": "11 AM–11 PM"
-      },
-      "description": "Hip neighborhood Italian restaurant",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIsERvC23gRVudSmAkyKncVyQUUqxGVIlwt3EuZJiNeMa21_iroGqWp7EoUz2t8w2cKPeJr_Shw-hu4Mof86xuum4mBJYnoz8z_S4n8GstSGnOIvM5PejsplldhQ9DRe2MTzhN=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIsERvC23gRVudSmAkyKncVyQUUqxGVIlwt3EuZJiNeMa21_iroGqWp7EoUz2t8w2cKPeJr_Shw-hu4Mof86xuum4mBJYnoz8z_S4n8GstSGnOIvM5PejsplldhQ9DRe2MTzhN=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=16864796475711288652",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJs8MdNo9ZwokRTPUHiArLC-o&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
-      "photos_link": null,
-      "posts_link": null,
-      "service_options": null
-    },
-    {
-      "title": "Song' E Napule",
-      "place_id": "ChIJ04qK9Y1ZwokRgw_VSJz_lAY",
-      "data_id": "0x89c2598df58a8ad3:0x694ff9c48d50f83",
-      "data_cid": "474284907482648451",
-      "rank": 5,
-      "rating": 4.7,
-      "reviews_count": 2752,
-      "price_level": null,
-      "type": "Pizza restaurant",
-      "types": [
-        "Pizza restaurant",
-        "Italian restaurant"
-      ],
-      "type_ids": [],
-      "extensions": [
-        {
-          "accessibility": [
-            "Wheelchair accessible entrance",
-            "Wheelchair accessible seating",
-            "Wheelchair accessible parking lot"
-          ]
-        }
-      ],
-      "address": "Song' E Napule, 132 W Houston St, New York, NY 10012",
-      "phone": "+12125335025",
-      "website": "http://www.songenapule.us/",
-      "gps_coordinates": {
-        "lat": 40.727921599999995,
-        "lng": -74.0014088
-      },
-      "open_state": "Open · Closes 11 PM",
-      "hours": "12–11 PM",
-      "operating_hours": {
-        "monday": "12–11 PM",
-        "tuesday": "12–11 PM",
-        "wednesday": "12–11 PM",
-        "thursday": "12–11 PM",
-        "friday": "12–11 PM",
-        "saturday": "12–11 PM",
-        "sunday": "12–11 PM"
-      },
-      "description": "Cozy restaurant for pizza and Italian fare",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeW2BaY74C53PBULAEGozHUYH_4kS9a5PqnmqY3X8lA9kh1hWfhK8geOXk0PXlvW4XTUKOZ5CE9cP_gYljPHJNfNEi7aejJLtsQm-WmXlbD0U0YPnC9ak5JEwhj5tD4CNoyrOEK7Q=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeW2BaY74C53PBULAEGozHUYH_4kS9a5PqnmqY3X8lA9kh1hWfhK8geOXk0PXlvW4XTUKOZ5CE9cP_gYljPHJNfNEi7aejJLtsQm-WmXlbD0U0YPnC9ak5JEwhj5tD4CNoyrOEK7Q=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=474284907482648451",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ04qK9Y1ZwokRgw_VSJz_lAY&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
-      "photos_link": null,
-      "posts_link": null,
-      "service_options": null
-    },
-    {
-      "title": "Uncle Paul's Pizza",
-      "place_id": "ChIJPxPd_P1YwokRfzLhSiACEoU",
-      "data_id": "0x89c258fdfcdd133f:0x851202204ae1327f",
-      "data_cid": "9588728894343688831",
-      "rank": 6,
-      "rating": 4.5,
-      "reviews_count": 2591,
-      "price_level": null,
-      "type": "Pizza restaurant",
-      "types": [
-        "Pizza restaurant",
-        "Breakfast restaurant",
-        "Caterer",
-        "Italian restaurant",
-        "Pizza delivery",
-        "Pizza Takeout"
-      ],
-      "type_ids": [],
-      "extensions": [
-        {
-          "accessibility": [
-            "Wheelchair accessible entrance"
-          ]
-        }
-      ],
-      "address": "Uncle Paul's Pizza, 70 Vanderbilt Ave, New York, NY 10017",
-      "phone": "+12129221200",
-      "website": "https://www.unclepaulspizzamenu.com/",
-      "gps_coordinates": {
-        "lat": 40.7546824,
-        "lng": -73.9768744
-      },
-      "open_state": "Open · Closes 10 PM",
-      "hours": "10 AM–10 PM",
-      "operating_hours": {
-        "monday": "10 AM–10 PM",
-        "tuesday": "10 AM–10 PM",
-        "wednesday": "10 AM–10 PM",
-        "thursday": "10 AM–10 PM",
-        "friday": "10 AM–10 PM",
-        "saturday": "10 AM–10 PM",
-        "sunday": "10 AM–10 PM"
-      },
-      "description": "Casual 24-hour Italian eatery",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsJAvDw5Bd7BWi_DOoVThFRdeIoaUSnCsQi_8S71F9bM9rCyjVUDs--xP-xGgMX_FfidtaqZ6yBRfXE1q9L6UtbYnGh_UJIKwV-hVwDcqvXX47hYO9MgoHQ6yy2JKYsULQ6TQ=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsJAvDw5Bd7BWi_DOoVThFRdeIoaUSnCsQi_8S71F9bM9rCyjVUDs--xP-xGgMX_FfidtaqZ6yBRfXE1q9L6UtbYnGh_UJIKwV-hVwDcqvXX47hYO9MgoHQ6yy2JKYsULQ6TQ=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=9588728894343688831",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJPxPd_P1YwokRfzLhSiACEoU&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
-      "photos_link": null,
-      "posts_link": null,
-      "service_options": null
-    },
-    {
       "title": "Nolita Pizza",
       "place_id": "ChIJQ9SZB4FZwokR4-JVxNDiHuw",
       "data_id": "0x89c259810799d443:0xec1ee2d0c455e2e3",
       "data_cid": "17014285828527350499",
-      "rank": 7,
+      "rank": 5,
       "rating": 4.8,
-      "reviews_count": 1686,
+      "reviews_count": 1687,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
@@ -367,17 +261,18 @@
       "service_options": null
     },
     {
-      "title": "John's of Bleecker Street",
-      "place_id": "ChIJuW43oZNZwokRdE5tLzpuykE",
-      "data_id": "0x89c25993a1376eb9:0x41ca6e3a2f6d4e74",
-      "data_cid": "4740722753943719540",
-      "rank": 8,
-      "rating": 4.6,
-      "reviews_count": 8795,
+      "title": "Lombardi's",
+      "place_id": "ChIJp-cWE4pZwokRmUI8_BIF8dg",
+      "data_id": "0x89c2598a1316e7a7:0xd8f10512fc3c4299",
+      "data_cid": "15632281360679060121",
+      "rank": 6,
+      "rating": 4.2,
+      "reviews_count": 9100,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
         "Pizza restaurant",
+        "Pizza delivery",
         "Pizza Takeout"
       ],
       "type_ids": [],
@@ -391,12 +286,12 @@
           ]
         }
       ],
-      "address": "John's of Bleecker Street, 278 Bleecker St, New York, NY 10014",
-      "phone": "+12122431680",
-      "website": "http://johnsofbleecker.com/",
+      "address": "Lombardi's, 30 Spring St, New York, NY 10012",
+      "phone": "+12129417994",
+      "website": "http://www.firstpizza.com/",
       "gps_coordinates": {
-        "lat": 40.7316187,
-        "lng": -74.00344679999999
+        "lat": 40.721602999999995,
+        "lng": -73.9956211
       },
       "open_state": "Open · Closes 10 PM",
       "hours": "11:30 AM–10 PM",
@@ -405,15 +300,66 @@
         "tuesday": "11:30 AM–10 PM",
         "wednesday": "11:30 AM–10 PM",
         "thursday": "11:30 AM–10 PM",
-        "friday": "11:30 AM–11 PM",
-        "saturday": "11:30 AM–11 PM",
+        "friday": "11:30 AM–12 AM",
+        "saturday": "11:30 AM–12 AM",
         "sunday": "11:30 AM–10 PM"
       },
-      "description": "Old-school brick-oven pizza",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCIGn20pt5I-ImR_NwLVMusmkY_sTFR_xzzUyCxg_ZodB7R_7wQj80U33WJrKo3hmz2zFeT-yjEsgewRzP26uKBTo6Tt-4Zzc3YKryKp6vGKmHh2Rs2RLErJy7tx0jzcB5TDc=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCIGn20pt5I-ImR_NwLVMusmkY_sTFR_xzzUyCxg_ZodB7R_7wQj80U33WJrKo3hmz2zFeT-yjEsgewRzP26uKBTo6Tt-4Zzc3YKryKp6vGKmHh2Rs2RLErJy7tx0jzcB5TDc=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=4740722753943719540",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJuW43oZNZwokRdE5tLzpuykE&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "description": "Classic pizza joint",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnZr9y2W2qF4Hf-_DUY1G_9Fs-29WyHplvSiyrUVzbhhOrpOuQRHUDS107NKGmK0ydpZgCvOWziKZBzYDbFQ3b_4NQ_zOnea96weTHbYrmUg5HhjcyE-o57Z58jIrASjgNwKHNsA=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnZr9y2W2qF4Hf-_DUY1G_9Fs-29WyHplvSiyrUVzbhhOrpOuQRHUDS107NKGmK0ydpZgCvOWziKZBzYDbFQ3b_4NQ_zOnea96weTHbYrmUg5HhjcyE-o57Z58jIrASjgNwKHNsA=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=15632281360679060121",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJp-cWE4pZwokRmUI8_BIF8dg&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "photos_link": null,
+      "posts_link": null,
+      "service_options": null
+    },
+    {
+      "title": "Scarr's Pizza",
+      "place_id": "ChIJOUqatilawokRguvFSj0wX7Y",
+      "data_id": "0x89c25a29b69a4a39:0xb65f303d4ac5eb82",
+      "data_cid": "13141275277496019842",
+      "rank": 7,
+      "rating": 4.3,
+      "reviews_count": 4995,
+      "price_level": null,
+      "type": "Pizza restaurant",
+      "types": [
+        "Pizza restaurant"
+      ],
+      "type_ids": [],
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair accessible entrance",
+            "Wheelchair accessible restroom",
+            "Wheelchair accessible seating",
+            "Wheelchair accessible parking lot"
+          ]
+        }
+      ],
+      "address": "Scarr's Pizza, 35 Orchard St, New York, NY 10002",
+      "phone": "+12123343481",
+      "website": "http://www.scarrspizza.com/",
+      "gps_coordinates": {
+        "lat": 40.7157238,
+        "lng": -73.99161149999999
+      },
+      "open_state": "Open · Closes 11 PM",
+      "hours": "11:30 AM–11 PM",
+      "operating_hours": {
+        "monday": "11:30 AM–11 PM",
+        "tuesday": "11:30 AM–11 PM",
+        "wednesday": "11:30 AM–11 PM",
+        "thursday": "11:30 AM–12 AM",
+        "friday": "11:30 AM–2 AM",
+        "saturday": "11:30 AM–12 AM",
+        "sunday": "11:30 AM–11 PM"
+      },
+      "description": "Retro-style slice & pie joint",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeI2nyVg09u9gEdVc4kFV2SB6fD1KrfhP3UdfnLEbi-oy0PMyaSgQl2tj4IiiUBKfx9ibXvVnaDxMEHsq7lJe_JxzoFnxJv5kc0tsz7MtHxJhp39fiaCZCfPJFB4k74fIg8wIn0FFhgaEp4=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeI2nyVg09u9gEdVc4kFV2SB6fD1KrfhP3UdfnLEbi-oy0PMyaSgQl2tj4IiiUBKfx9ibXvVnaDxMEHsq7lJe_JxzoFnxJv5kc0tsz7MtHxJhp39fiaCZCfPJFB4k74fIg8wIn0FFhgaEp4=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=13141275277496019842",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJOUqatilawokRguvFSj0wX7Y&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
       "posts_link": null,
       "service_options": null
@@ -423,7 +369,7 @@
       "place_id": "ChIJ8Q2WSpJZwokRQz-bYYgEskM",
       "data_id": "0x89c259924a960df1:0x43b20488619b3f43",
       "data_cid": "4877966330195296067",
-      "rank": 9,
+      "rank": 8,
       "rating": 4.4,
       "reviews_count": 10828,
       "price_level": null,
@@ -463,8 +409,8 @@
         "sunday": "10 AM–3 AM"
       },
       "description": "Classic New York-style pizzeria",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7TxGNLkrStqoscSJNF_ZLoAMk9P83ju543au-RJcDSWTiflzhUuPZy467P0TaaS5ZWcwq7opVDfCkxOAoMtNfwybedmdHWB6Aj3gkHPMs23kVYPuTmRumNCecGSA3zsa8OIJHkxIgTqg6=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7TxGNLkrStqoscSJNF_ZLoAMk9P83ju543au-RJcDSWTiflzhUuPZy467P0TaaS5ZWcwq7opVDfCkxOAoMtNfwybedmdHWB6Aj3gkHPMs23kVYPuTmRumNCecGSA3zsa8OIJHkxIgTqg6=w4032-h3024-k-no",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcK8sQHDe8cVHQ0MPpr90RsjOK8bN0WbDdBHJjgqeeNSYNAllvzXgd3F1l94GBlTiLRDQ5sDd8xXXvZnVkqL5MevU7dNVMb3YD488u8jrSr5pjUv1x8LGm2MvpeGGcYSqDMUKwajnHSZeTu=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcK8sQHDe8cVHQ0MPpr90RsjOK8bN0WbDdBHJjgqeeNSYNAllvzXgd3F1l94GBlTiLRDQ5sDd8xXXvZnVkqL5MevU7dNVMb3YD488u8jrSr5pjUv1x8LGm2MvpeGGcYSqDMUKwajnHSZeTu=w4032-h3024-k-no",
       "google_maps_url": "https://maps.google.com/?cid=4877966330195296067",
       "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ8Q2WSpJZwokRQz-bYYgEskM&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
@@ -476,7 +422,7 @@
       "place_id": "ChIJrXXKn5NZwokR78g0ipCnY60",
       "data_id": "0x89c259939fca75ad:0xad63a7908a34c8ef",
       "data_cid": "12494014030491732207",
-      "rank": 10,
+      "rank": 9,
       "rating": 4.5,
       "reviews_count": 6663,
       "price_level": null,
@@ -531,149 +477,106 @@
       "service_options": null
     },
     {
-      "title": "Unregular Pizza",
-      "place_id": "ChIJY5XrfwVZwokRw3jqTvqqtSA",
-      "data_id": "0x89c259057feb9563:0x20b5aafa4eea78c3",
-      "data_cid": "2356977972040857795",
-      "rank": 11,
-      "rating": 4.7,
-      "reviews_count": 1821,
+      "title": "Joe’s Pizza",
+      "place_id": "ChIJqdNaaBVbwokRLTafYrQlZI8",
+      "data_id": "0x89c25b15685ad3a9:0x8f6425b4629f362d",
+      "data_cid": "10332424901773702701",
+      "rank": 10,
+      "rating": 4.5,
+      "reviews_count": 7414,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
         "Pizza restaurant",
-        "Italian restaurant"
+        "Pizza Takeout"
       ],
       "type_ids": [],
       "extensions": [
         {
           "accessibility": [
+            "Wheelchair accessible entrance",
             "Wheelchair accessible parking lot",
             "Wheelchair accessible seating"
           ]
         }
       ],
-      "address": "Unregular Pizza, 135 4th Ave, New York, NY 10003",
-      "phone": "+16466094699",
-      "website": "http://www.unregularpizza.com/",
+      "address": "Joe’s Pizza, 124 Fulton St, New York, NY 10038",
+      "phone": "+12122670860",
+      "website": "http://joespizzanyc.com/",
       "gps_coordinates": {
-        "lat": 40.733667499999996,
-        "lng": -73.9896018
+        "lat": 40.7100842,
+        "lng": -74.007677
       },
-      "open_state": "Open · Closes 10 PM",
-      "hours": "11 AM–10 PM",
+      "open_state": "Open · Closes 3 AM",
+      "hours": "10 AM–3 AM",
       "operating_hours": {
-        "monday": "11 AM–10 PM",
-        "tuesday": "11 AM–10 PM",
-        "wednesday": "11 AM–10 PM",
-        "thursday": "11 AM–10 PM",
-        "friday": "11 AM–11 PM",
-        "saturday": "11 AM–11 PM",
-        "sunday": "11 AM–10 PM"
+        "monday": "10 AM–3 AM",
+        "tuesday": "10 AM–3 AM",
+        "wednesday": "10 AM–3 AM",
+        "thursday": "10 AM–4 AM",
+        "friday": "10 AM–5 AM",
+        "saturday": "10 AM–5 AM",
+        "sunday": "10 AM–3 AM"
       },
-      "description": "Slices and sandwiches in a colorful space",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpDCJlfW8xPSgqk4Rz0Yxl8eaBc9T31E2mfZY-WzMT2f1D4MwvJ8P-k7Wl5HSd3UIrlw01gF4X4IMrs6c_dh_ZzlLo018ITMi4zE9gkv30rtDEFyYpYXP8AfFlSBhlG_dK-WVw=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpDCJlfW8xPSgqk4Rz0Yxl8eaBc9T31E2mfZY-WzMT2f1D4MwvJ8P-k7Wl5HSd3UIrlw01gF4X4IMrs6c_dh_ZzlLo018ITMi4zE9gkv30rtDEFyYpYXP8AfFlSBhlG_dK-WVw=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=2356977972040857795",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJY5XrfwVZwokRw3jqTvqqtSA&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "description": "NYC-style counter slice shop",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfr8k1WE9ZS15SENdkRqiK4h8mONOecpHqwCh3CuGY9B759_YkXeeysmJCAW-UnZgCu3rnp3BMEiBr3fv68BgMGPpPgOorv4rUImOLg8hKjSYQ1O5U8A8tltYOTi4ItnDVguQC5O4Zp2jo=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfr8k1WE9ZS15SENdkRqiK4h8mONOecpHqwCh3CuGY9B759_YkXeeysmJCAW-UnZgCu3rnp3BMEiBr3fv68BgMGPpPgOorv4rUImOLg8hKjSYQ1O5U8A8tltYOTi4ItnDVguQC5O4Zp2jo=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=10332424901773702701",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJqdNaaBVbwokRLTafYrQlZI8&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
       "posts_link": null,
       "service_options": null
     },
     {
-      "title": "Underground Pizza",
-      "place_id": "ChIJqW49gRZawokR2Qe0VaIztUU",
-      "data_id": "0x89c25a16813d6ea9:0x45b533a255b407d9",
-      "data_cid": "5022977731717236697",
-      "rank": 12,
+      "title": "Rubirosa",
+      "place_id": "ChIJs8MdNo9ZwokRTPUHiArLC-o",
+      "data_id": "0x89c2598f361dc3b3:0xea0bcb0a8807f54c",
+      "data_cid": "16864796475711288652",
+      "rank": 11,
       "rating": 4.7,
-      "reviews_count": 940,
-      "price_level": null,
-      "type": "Pizza restaurant",
-      "types": [
-        "Pizza restaurant"
-      ],
-      "type_ids": [],
-      "extensions": [
-        {
-          "accessibility": [
-            "Wheelchair accessible entrance"
-          ]
-        }
-      ],
-      "address": "Underground Pizza, 3 Hanover Square Apt 2615, New York, NY 10004",
-      "phone": "+12124254442",
-      "website": "https://undergroundpizzanyny.com/",
-      "gps_coordinates": {
-        "lat": 40.7049516,
-        "lng": -74.0097251
-      },
-      "open_state": "Open · Closes 9 PM",
-      "hours": "10 AM–9 PM",
-      "operating_hours": {
-        "monday": "10 AM–9 PM",
-        "tuesday": "10 AM–9 PM",
-        "wednesday": "10 AM–9 PM",
-        "thursday": "10 AM–9 PM",
-        "friday": "10 AM–9 PM",
-        "saturday": "10 AM–9 PM",
-        "sunday": "Closed"
-      },
-      "description": "Local pizzeria with specialty pies",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzrp0fGlLTp_P6fQNbu_l_0jyuVVcGEyA3Mswz-de2L0vYdCY1rs9OHu6_5wVGB9ZGn6-U8GzHZRmcndFp8T5iaNAJIKtTDs8dsdzMc-jCnh8cUBWppiSdbVyiZ0dcyMlJnrhtwCH6_wU=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzrp0fGlLTp_P6fQNbu_l_0jyuVVcGEyA3Mswz-de2L0vYdCY1rs9OHu6_5wVGB9ZGn6-U8GzHZRmcndFp8T5iaNAJIKtTDs8dsdzMc-jCnh8cUBWppiSdbVyiZ0dcyMlJnrhtwCH6_wU=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=5022977731717236697",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJqW49gRZawokR2Qe0VaIztUU&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
-      "photos_link": null,
-      "posts_link": null,
-      "service_options": null
-    },
-    {
-      "title": "Capizzi",
-      "place_id": "ChIJURgSuVJYwokRyUTyhXB9K4c",
-      "data_id": "0x89c25852b9121851:0x872b7d7085f244c9",
-      "data_cid": "9740016541355885769",
-      "rank": 13,
-      "rating": 4.6,
-      "reviews_count": 2506,
+      "reviews_count": 7900,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
         "Pizza restaurant",
-        "Italian restaurant",
-        "Wine bar"
+        "Gluten-free restaurant",
+        "Pasta shop",
+        "Pizza Takeout"
       ],
       "type_ids": [],
       "extensions": [
         {
           "accessibility": [
+            "Wheelchair accessible entrance",
+            "Wheelchair accessible restroom",
+            "Wheelchair accessible seating",
             "Wheelchair accessible parking lot"
           ]
         }
       ],
-      "address": "Capizzi, 547 9th Ave, New York, NY 10018",
-      "phone": "+15186195524",
-      "website": "http://capizzinyc.com/",
+      "address": "Rubirosa, 235 Mulberry St, New York, NY 10012",
+      "phone": "+12129650500",
+      "website": "https://www.rubirosanyc.com/",
       "gps_coordinates": {
-        "lat": 40.7574821,
-        "lng": -73.99364469999999
+        "lat": 40.722738299999996,
+        "lng": -73.9961347
       },
-      "open_state": "Open · Closes 3:30 PM · Reopens 5 PM",
-      "hours": "11 AM–3:30 PM, 5–11 PM",
+      "open_state": "Open · Closes 11 PM",
+      "hours": "11 AM–11 PM",
       "operating_hours": {
-        "monday": "11 AM–3:30 PM, 5–11 PM",
-        "tuesday": "11 AM–3:30 PM, 5–11 PM",
-        "wednesday": "11 AM–3:30 PM, 5–11 PM",
-        "thursday": "11 AM–3:30 PM, 5–11 PM",
-        "friday": "11 AM–3:30 PM, 5 PM–12 AM",
-        "saturday": "11 AM–3:30 PM, 5 PM–12 AM",
-        "sunday": "12–10 PM"
+        "monday": "11 AM–11 PM",
+        "tuesday": "11 AM–11 PM",
+        "wednesday": "11 AM–11 PM",
+        "thursday": "11 AM–11 PM",
+        "friday": "11 AM–11 PM",
+        "saturday": "11 AM–11 PM",
+        "sunday": "11 AM–11 PM"
       },
-      "description": "Brick-oven Neapolitan-style pizzas",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsHaoGin2xjGzbCHvaIZWbFyGa2vLkj-hJ7ih4R5DUYtnJNx10clvaZRZDdBLcqMMaglxBv_Q6cUC3KsArEHKQkdU0-I2j2NMQ9yCYJNE6t6bxBeaDCmazVzVgRyG_LWobuXSSWg=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsHaoGin2xjGzbCHvaIZWbFyGa2vLkj-hJ7ih4R5DUYtnJNx10clvaZRZDdBLcqMMaglxBv_Q6cUC3KsArEHKQkdU0-I2j2NMQ9yCYJNE6t6bxBeaDCmazVzVgRyG_LWobuXSSWg=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=9740016541355885769",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJURgSuVJYwokRyUTyhXB9K4c&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "description": "Hip neighborhood Italian restaurant",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIsERvC23gRVudSmAkyKncVyQUUqxGVIlwt3EuZJiNeMa21_iroGqWp7EoUz2t8w2cKPeJr_Shw-hu4Mof86xuum4mBJYnoz8z_S4n8GstSGnOIvM5PejsplldhQ9DRe2MTzhN=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIsERvC23gRVudSmAkyKncVyQUUqxGVIlwt3EuZJiNeMa21_iroGqWp7EoUz2t8w2cKPeJr_Shw-hu4Mof86xuum4mBJYnoz8z_S4n8GstSGnOIvM5PejsplldhQ9DRe2MTzhN=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=16864796475711288652",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJs8MdNo9ZwokRTPUHiArLC-o&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
       "posts_link": null,
       "service_options": null
@@ -683,7 +586,7 @@
       "place_id": "ChIJqcgHCJ1ZwokRRmJ-uWL5DAA",
       "data_id": "0x89c2599d0807c8a9:0xcf962b97e6246",
       "data_cid": "3651902134706758",
-      "rank": 14,
+      "rank": 12,
       "rating": 4.5,
       "reviews_count": 2559,
       "price_level": null,
@@ -737,124 +640,225 @@
       "service_options": null
     },
     {
-      "title": "Uncle Sam's Pizza",
-      "place_id": "ChIJOSJjkXxZwokRy1nEgF7hFtU",
-      "data_id": "0x89c2597c91632239:0xd516e15e80c459cb",
-      "data_cid": "15354707775569811915",
-      "rank": 15,
-      "rating": 4.9,
-      "reviews_count": 1642,
+      "title": "Uncle Paul's Pizza",
+      "place_id": "ChIJPxPd_P1YwokRfzLhSiACEoU",
+      "data_id": "0x89c258fdfcdd133f:0x851202204ae1327f",
+      "data_cid": "9588728894343688831",
+      "rank": 13,
+      "rating": 4.5,
+      "reviews_count": 2592,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
         "Pizza restaurant",
-        "Italian restaurant"
+        "Breakfast restaurant",
+        "Caterer",
+        "Italian restaurant",
+        "Pizza delivery",
+        "Pizza Takeout"
+      ],
+      "type_ids": [],
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair accessible entrance"
+          ]
+        }
+      ],
+      "address": "Uncle Paul's Pizza, 70 Vanderbilt Ave, New York, NY 10017",
+      "phone": "+12129221200",
+      "website": "https://www.unclepaulspizzamenu.com/",
+      "gps_coordinates": {
+        "lat": 40.7546824,
+        "lng": -73.9768744
+      },
+      "open_state": "Open · Closes 10 PM",
+      "hours": "10 AM–10 PM",
+      "operating_hours": {
+        "monday": "10 AM–10 PM",
+        "tuesday": "10 AM–10 PM",
+        "wednesday": "10 AM–10 PM",
+        "thursday": "10 AM–10 PM",
+        "friday": "10 AM–10 PM",
+        "saturday": "10 AM–10 PM",
+        "sunday": "10 AM–10 PM"
+      },
+      "description": "Casual 24-hour Italian eatery",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpsNz4da50zYJzPxVD2AZ0vx4Vf27HQys2Y6AuYF5u5N-g6ZEXYePsW7vyMFxYk42tbV8cLfVLgwZg5tdC3x33FxWAIObTKHbrkfWbOvTiiiJcavGcy1ORhLCsbdez8RInQCk=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpsNz4da50zYJzPxVD2AZ0vx4Vf27HQys2Y6AuYF5u5N-g6ZEXYePsW7vyMFxYk42tbV8cLfVLgwZg5tdC3x33FxWAIObTKHbrkfWbOvTiiiJcavGcy1ORhLCsbdez8RInQCk=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=9588728894343688831",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJPxPd_P1YwokRfzLhSiACEoU&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "photos_link": null,
+      "posts_link": null,
+      "service_options": null
+    },
+    {
+      "title": "Grimaldi's Pizzeria",
+      "place_id": "ChIJgzfayTBawokR9jTsF6hLf40",
+      "data_id": "0x89c25a30c9da3783:0x8d7f4ba817ec34f6",
+      "data_cid": "10195951266718037238",
+      "rank": 14,
+      "rating": 4.2,
+      "reviews_count": 9827,
+      "price_level": null,
+      "type": "Pizza restaurant",
+      "types": [
+        "Pizza restaurant",
+        "Family restaurant",
+        "Italian restaurant",
+        "Wine bar"
       ],
       "type_ids": [],
       "extensions": [
         {
           "accessibility": [
             "Wheelchair accessible entrance",
+            "Wheelchair accessible restroom",
             "Wheelchair accessible seating",
             "Wheelchair accessible parking lot"
           ]
         }
       ],
-      "address": "Uncle Sam's Pizza, 17 Clinton St, New York, NY 10002",
-      "phone": "+16468761111",
-      "website": "https://www.unclesamspizzanyc.com/?utm_source=gbp",
+      "address": "Grimaldi's Pizzeria, 1 Front St, Brooklyn, NY 11201",
+      "phone": "+17188584300",
+      "website": "https://www.grimaldispizzeria.com/locations/1-front-street-brooklyn/",
       "gps_coordinates": {
-        "lat": 40.7208699,
-        "lng": -73.9844002
+        "lat": 40.7026459,
+        "lng": -73.993247
       },
-      "open_state": "Open · Closes 2 AM",
-      "hours": "11 AM–2 AM",
+      "open_state": "Open · Closes 10 PM",
+      "hours": "11 AM–10 PM",
       "operating_hours": {
-        "monday": "11 AM–12 AM",
-        "tuesday": "11 AM–2 AM",
-        "wednesday": "11 AM–2 AM",
-        "thursday": "11 AM–2 AM",
-        "friday": "11 AM–4 AM",
-        "saturday": "11 AM–4 AM",
-        "sunday": "11 AM–12 AM"
+        "monday": "11 AM–10 PM",
+        "tuesday": "11 AM–10 PM",
+        "wednesday": "11 AM–10 PM",
+        "thursday": "11 AM–10 PM",
+        "friday": "11 AM–11 PM",
+        "saturday": "11 AM–11 PM",
+        "sunday": "11 AM–11 PM"
       },
-      "description": null,
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc-2y8x26-zIdyZDz6o7nFFOB5G07dLehl2yLkYzjvgfopBFk063_CcM8EE8DriHdqrRjldIZIvBsDczv_oWDBKBOR-vrDpDo1xg5BLA2XuWs2EekFHCdtbhnWSvIlanKyhuxcS4L5VVyI=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc-2y8x26-zIdyZDz6o7nFFOB5G07dLehl2yLkYzjvgfopBFk063_CcM8EE8DriHdqrRjldIZIvBsDczv_oWDBKBOR-vrDpDo1xg5BLA2XuWs2EekFHCdtbhnWSvIlanKyhuxcS4L5VVyI=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=15354707775569811915",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJOSJjkXxZwokRy1nEgF7hFtU&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "description": "Coal-fired pizzas in a casual space",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTrcND1OtUhAaoCyBKZm3Ey7q23oY0OiUiv1j2tSopR0Dnl-EkYY9CAC5Stp5-dsx4P26i6ICkH6NfeaEl6bJOCdtjI1VBX3R2iEXPPIkdK2GWOW0vi0E67K2lepAqLAsArSPlFg=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTrcND1OtUhAaoCyBKZm3Ey7q23oY0OiUiv1j2tSopR0Dnl-EkYY9CAC5Stp5-dsx4P26i6ICkH6NfeaEl6bJOCdtjI1VBX3R2iEXPPIkdK2GWOW0vi0E67K2lepAqLAsArSPlFg=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=10195951266718037238",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJgzfayTBawokR9jTsF6hLf40&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
       "posts_link": null,
       "service_options": null
     },
     {
-      "title": "Kesté Pizza e Vino",
-      "place_id": "ChIJ6ffdpJNZwokRmcafdROM5q0",
-      "data_id": "0x89c25993a4ddf7e9:0xade68c13759fc699",
-      "data_cid": "12530857028410656409",
-      "rank": 16,
-      "rating": 4.6,
-      "reviews_count": 3509,
+      "title": "Little Charli",
+      "place_id": "ChIJi9KyP7JZwokRODCiGhV2_KI",
+      "data_id": "0x89c259b23fb2d28b:0xa2fc76151aa23038",
+      "data_cid": "11744391761288638520",
+      "rank": 15,
+      "rating": 4.9,
+      "reviews_count": 1009,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
-        "Pizza restaurant",
-        "Banquet hall",
-        "Bar",
-        "Cooking class",
-        "Event planner",
-        "Italian restaurant",
-        "Party planner",
-        "Pizza delivery",
-        "Pizza Takeout",
-        "Restaurant"
+        "Pizza restaurant"
       ],
       "type_ids": [],
       "extensions": [
         {
           "accessibility": [
             "Wheelchair accessible entrance",
-            "Wheelchair accessible parking lot",
             "Wheelchair accessible restroom",
-            "Wheelchair accessible seating"
+            "Wheelchair accessible seating",
+            "Wheelchair accessible parking lot"
           ]
         }
       ],
-      "address": "Kesté Pizza e Vino, 77 Fulton St, New York, NY 10038",
-      "phone": "+12122431500",
-      "website": "https://kestepizzeria.com/",
+      "address": "Little Charli, 271 Bleecker St, New York, NY 10014",
+      "phone": "+19172616303",
+      "website": "https://littlecharli.com/",
       "gps_coordinates": {
-        "lat": 40.7092773,
-        "lng": -74.0049159
+        "lat": 40.731534499999995,
+        "lng": -74.0029626
       },
-      "open_state": "Open · Closes 9:30 PM",
-      "hours": "11 AM–9:30 PM",
+      "open_state": "Open · Closes 11 PM",
+      "hours": "4–11 PM",
       "operating_hours": {
-        "monday": "11 AM–9:30 PM",
-        "tuesday": "11 AM–9:30 PM",
-        "wednesday": "11 AM–9:30 PM",
-        "thursday": "11 AM–9:30 PM",
-        "friday": "11 AM–10:30 PM",
-        "saturday": "11 AM–10:30 PM",
-        "sunday": "11 AM–9 PM"
+        "monday": "Closed",
+        "tuesday": "4–11 PM",
+        "wednesday": "4–11 PM",
+        "thursday": "4 PM–12 AM",
+        "friday": "4 PM–12 AM",
+        "saturday": "2 PM–12 AM",
+        "sunday": "2–10 PM"
       },
-      "description": "Neapolitan pizza with unusual toppings",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeEZXnLOuY0r5EAbdoNGH64t4Uo64WtesunNJvSeMh7p2gF0EfiU5u0oCAC07FUP2t69SZIjnq0RssDwni5zpPy52NEFn7AArtodebC7PCBxno7JytHobGX0pRKQJmLjRO-Yvf5=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeEZXnLOuY0r5EAbdoNGH64t4Uo64WtesunNJvSeMh7p2gF0EfiU5u0oCAC07FUP2t69SZIjnq0RssDwni5zpPy52NEFn7AArtodebC7PCBxno7JytHobGX0pRKQJmLjRO-Yvf5=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=12530857028410656409",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ6ffdpJNZwokRmcafdROM5q0&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "description": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUT3-FeNsXpXip3QIqnJRvB98EnesIIV8u3kS9ODOXlhJyTrbV30wMWJBbA60S1gjbJOpzp26TTQPOCnegzhT48SkOFAqub7ehydiT-gDz8qtqeBqxMX59bGVxrI3HBW5-tGNNJGgqR-KD=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUT3-FeNsXpXip3QIqnJRvB98EnesIIV8u3kS9ODOXlhJyTrbV30wMWJBbA60S1gjbJOpzp26TTQPOCnegzhT48SkOFAqub7ehydiT-gDz8qtqeBqxMX59bGVxrI3HBW5-tGNNJGgqR-KD=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=11744391761288638520",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJi9KyP7JZwokRODCiGhV2_KI&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
       "posts_link": null,
       "service_options": null
     },
     {
-      "title": "Pizza Loves Sauce - Lower East Side",
-      "place_id": "ChIJ52tvBGhZwokROhzPBm3wPrU",
-      "data_id": "0x89c25968046f6be7:0xb53ef06d06cf1c3a",
-      "data_cid": "13060140320477355066",
+      "title": "The Pizza Box NY",
+      "place_id": "ChIJTTbdRQBZwokRDRyTNOktpV4",
+      "data_id": "0x89c2590045dd364d:0x5ea52de934931c0d",
+      "data_cid": "6819907690355170317",
+      "rank": 16,
+      "rating": 5.0,
+      "reviews_count": 1254,
+      "price_level": null,
+      "type": "Pizza restaurant",
+      "types": [
+        "Pizza restaurant",
+        "Caterer",
+        "Gluten-free restaurant",
+        "Italian restaurant",
+        "Pizza delivery",
+        "Pizza Takeout"
+      ],
+      "type_ids": [],
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair accessible entrance",
+            "Wheelchair accessible seating"
+          ]
+        }
+      ],
+      "address": "The Pizza Box NY, 176 Bleecker St, New York, NY 10012",
+      "phone": "+16467070075",
+      "website": "https://thepizzaboxny.com/?utm_source=google",
+      "gps_coordinates": {
+        "lat": 40.728890299999996,
+        "lng": -74.0008386
+      },
+      "open_state": "Open · Closes 10 PM",
+      "hours": "11 AM–10 PM",
+      "operating_hours": {
+        "monday": "Closed",
+        "tuesday": "11 AM–10 PM",
+        "wednesday": "11 AM–10 PM",
+        "thursday": "11 AM–10 PM",
+        "friday": "11 AM–12 AM",
+        "saturday": "11 AM–11:45 PM",
+        "sunday": "11 AM–9 PM"
+      },
+      "description": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5pXu9tgFzAGpsqKqqBbeBObpEgJ_6sVML7D28mOgG-FBT_v-DlqjbvTDKdESEntXJkX745Oi3-fheH4OarjsPLGE23nU62ijNORfOWdMb1UKNa1mqXymtRMLF6LDtAqMM-sNAuVfiwLD6=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5pXu9tgFzAGpsqKqqBbeBObpEgJ_6sVML7D28mOgG-FBT_v-DlqjbvTDKdESEntXJkX745Oi3-fheH4OarjsPLGE23nU62ijNORfOWdMb1UKNa1mqXymtRMLF6LDtAqMM-sNAuVfiwLD6=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=6819907690355170317",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJTTbdRQBZwokRDRyTNOktpV4&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "photos_link": null,
+      "posts_link": null,
+      "service_options": null
+    },
+    {
+      "title": "Joe's Pizza",
+      "place_id": "ChIJCWif3p5ZwokRwiawXpWqqXE",
+      "data_id": "0x89c2599ede9f6809:0x71a9aa955eb026c2",
+      "data_cid": "8190264955865409218",
       "rank": 17,
-      "rating": 4.8,
-      "reviews_count": 1257,
+      "rating": 4.3,
+      "reviews_count": 4915,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
@@ -869,81 +873,29 @@
           ]
         }
       ],
-      "address": "Pizza Loves Sauce - Lower East Side, 147 E Houston St, New York, NY 10002",
-      "phone": "+19177658029",
-      "website": "https://pizzalovessauce.com/",
+      "address": "Joe's Pizza, 150 E 14th St, New York, NY 10003",
+      "phone": "+12123889474",
+      "website": "http://www.joespizzanyc.com/",
       "gps_coordinates": {
-        "lat": 40.723033,
-        "lng": -73.98969
+        "lat": 40.7332362,
+        "lng": -73.9876852
       },
-      "open_state": "Open · Closes 12 AM",
-      "hours": "12 PM–12 AM",
+      "open_state": "Open · Closes 3 AM",
+      "hours": "9 AM–3 AM",
       "operating_hours": {
-        "monday": "12 PM–12 AM",
-        "tuesday": "12 PM–12 AM",
-        "wednesday": "12 PM–12 AM",
-        "thursday": "Closed",
-        "friday": "12 PM–4 AM",
-        "saturday": "12 PM–4 AM",
-        "sunday": "12 PM–12 AM"
+        "monday": "9 AM–3 AM",
+        "tuesday": "9 AM–3 AM",
+        "wednesday": "9 AM–3 AM",
+        "thursday": "9 AM–4 AM",
+        "friday": "9 AM–5 AM",
+        "saturday": "9 AM–5 AM",
+        "sunday": "9 AM–3 AM"
       },
-      "description": null,
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZKGiVoNlGJRm4bDedjCV0gYh0HCDPw1bAOvw04GDprZHMoO3OsnjuJn6aFxXbd1WnPwYsFkn8XQBYcPjcjn12pAP7Q2NgaPbmfcLLLqJe7QjUqVihOBUm0xdeFoqaLP_8Pm01gw=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZKGiVoNlGJRm4bDedjCV0gYh0HCDPw1bAOvw04GDprZHMoO3OsnjuJn6aFxXbd1WnPwYsFkn8XQBYcPjcjn12pAP7Q2NgaPbmfcLLLqJe7QjUqVihOBUm0xdeFoqaLP_8Pm01gw=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=13060140320477355066",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ52tvBGhZwokROhzPBm3wPrU&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
-      "photos_link": null,
-      "posts_link": null,
-      "service_options": null
-    },
-    {
-      "title": "OLIO E PIÙ",
-      "place_id": "ChIJ_RUJvZZZwokRNUEv3K4nSik",
-      "data_id": "0x89c25996bd0915fd:0x294a27aedc2f4135",
-      "data_cid": "2975234135803511093",
-      "rank": 18,
-      "rating": 4.7,
-      "reviews_count": 13255,
-      "price_level": null,
-      "type": "Italian restaurant",
-      "types": [
-        "Italian restaurant",
-        "Restaurant"
-      ],
-      "type_ids": [],
-      "extensions": [
-        {
-          "accessibility": [
-            "Wheelchair accessible entrance",
-            "Wheelchair accessible restroom",
-            "Wheelchair accessible seating",
-            "Wheelchair accessible parking lot"
-          ]
-        }
-      ],
-      "address": "OLIO E PIÙ, 3 Greenwich Ave, New York, NY 10014",
-      "phone": "+12122436546",
-      "website": "https://www.olioepiu.com/",
-      "gps_coordinates": {
-        "lat": 40.7338208,
-        "lng": -73.99979309999999
-      },
-      "open_state": "Open · Closes 12 AM",
-      "hours": "11 AM–12 AM",
-      "operating_hours": {
-        "monday": "11 AM–12 AM",
-        "tuesday": "11 AM–12 AM",
-        "wednesday": "11 AM–12 AM",
-        "thursday": "11 AM–12 AM",
-        "friday": "11 AM–12 AM",
-        "saturday": "10 AM–12 AM",
-        "sunday": "10 AM–12 AM"
-      },
-      "description": "Neapolitan pizza & pasta",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0crqiXQdujD7KQJL4GMLf08oDq6OSLNejTmh66X5Ht1L-TnB7LVr7IXq-kS-9QsbtlSaKkahd3WcONVJKdZjITcR7lvYYTUSGCqHiS5Y-IE6hLU1K8rymEnlPsroTJ89FiwY=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0crqiXQdujD7KQJL4GMLf08oDq6OSLNejTmh66X5Ht1L-TnB7LVr7IXq-kS-9QsbtlSaKkahd3WcONVJKdZjITcR7lvYYTUSGCqHiS5Y-IE6hLU1K8rymEnlPsroTJ89FiwY=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=2975234135803511093",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ_RUJvZZZwokRNUEv3K4nSik&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "description": "Longtime counter-serve NY-style pies",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6VqPddbShlq7DU4Ji9v1rNPuzJVNOchVOq3E7byc3EElhJJWs-VBSfyd-016S-je9OhSC1YlHjjJN37O7lHrUW6BE5BkBa8FTdhnbDqbHztK2uw6lRwXt523i8tUaUvj8fC8jQg=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6VqPddbShlq7DU4Ji9v1rNPuzJVNOchVOq3E7byc3EElhJJWs-VBSfyd-016S-je9OhSC1YlHjjJN37O7lHrUW6BE5BkBa8FTdhnbDqbHztK2uw6lRwXt523i8tUaUvj8fC8jQg=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=8190264955865409218",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJCWif3p5ZwokRwiawXpWqqXE&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
       "posts_link": null,
       "service_options": null
@@ -953,9 +905,9 @@
       "place_id": "ChIJaeOQ3IhZwokRtTqgShbnjZE",
       "data_id": "0x89c25988dc90e369:0x918de7164aa03ab5",
       "data_cid": "10488293190143064757",
-      "rank": 19,
+      "rank": 18,
       "rating": 4.6,
-      "reviews_count": 3121,
+      "reviews_count": 3122,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
@@ -999,52 +951,113 @@
       "service_options": null
     },
     {
-      "title": "Joe’s Pizza",
-      "place_id": "ChIJqdNaaBVbwokRLTafYrQlZI8",
-      "data_id": "0x89c25b15685ad3a9:0x8f6425b4629f362d",
-      "data_cid": "10332424901773702701",
-      "rank": 20,
-      "rating": 4.5,
-      "reviews_count": 7414,
+      "title": "Little Italy Pizza",
+      "place_id": "ChIJj5R4TqhZwokRuxkrhtALBKk",
+      "data_id": "0x89c259a84e78948f:0xa9040bd0862b19bb",
+      "data_cid": "12178872282548738491",
+      "rank": 19,
+      "rating": 4.2,
+      "reviews_count": 4399,
       "price_level": null,
       "type": "Pizza restaurant",
       "types": [
         "Pizza restaurant",
-        "Pizza Takeout"
+        "Italian restaurant",
+        "Lunch restaurant",
+        "Delivery Restaurant",
+        "Takeout Restaurant",
+        "Pizza delivery",
+        "Pizza Takeout",
+        "Restaurant",
+        "Sicilian restaurant",
+        "Southern Italian restaurant"
       ],
       "type_ids": [],
       "extensions": [
         {
           "accessibility": [
             "Wheelchair accessible entrance",
-            "Wheelchair accessible parking lot",
-            "Wheelchair accessible seating"
+            "Wheelchair accessible restroom",
+            "Wheelchair accessible seating",
+            "Wheelchair accessible parking lot"
           ]
         }
       ],
-      "address": "Joe’s Pizza, 124 Fulton St, New York, NY 10038",
-      "phone": "+12122670860",
-      "website": "http://joespizzanyc.com/",
+      "address": "Little Italy Pizza, 2 E 33rd St, New York, NY 10016",
+      "phone": "+12124815200",
+      "website": "https://littleitalypizza.com/",
       "gps_coordinates": {
-        "lat": 40.7100842,
-        "lng": -74.007677
+        "lat": 40.747606999999995,
+        "lng": -73.9848854
       },
-      "open_state": "Open · Closes 3 AM",
-      "hours": "10 AM–3 AM",
+      "open_state": "Open · Closes 4 AM",
+      "hours": "9 AM–4 AM",
       "operating_hours": {
-        "monday": "10 AM–3 AM",
-        "tuesday": "10 AM–3 AM",
-        "wednesday": "10 AM–3 AM",
-        "thursday": "10 AM–4 AM",
-        "friday": "10 AM–5 AM",
-        "saturday": "10 AM–5 AM",
-        "sunday": "10 AM–3 AM"
+        "monday": "9 AM–4 AM",
+        "tuesday": "9 AM–4 AM",
+        "wednesday": "9 AM–4 AM",
+        "thursday": "9 AM–4 AM",
+        "friday": "9 AM–5 AM",
+        "saturday": "9 AM–5 AM",
+        "sunday": "9 AM–4 AM"
       },
-      "description": "NYC-style counter slice shop",
-      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfr8k1WE9ZS15SENdkRqiK4h8mONOecpHqwCh3CuGY9B759_YkXeeysmJCAW-UnZgCu3rnp3BMEiBr3fv68BgMGPpPgOorv4rUImOLg8hKjSYQ1O5U8A8tltYOTi4ItnDVguQC5O4Zp2jo=w400-h300-k-no",
-      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfr8k1WE9ZS15SENdkRqiK4h8mONOecpHqwCh3CuGY9B759_YkXeeysmJCAW-UnZgCu3rnp3BMEiBr3fv68BgMGPpPgOorv4rUImOLg8hKjSYQ1O5U8A8tltYOTi4ItnDVguQC5O4Zp2jo=w4032-h3024-k-no",
-      "google_maps_url": "https://maps.google.com/?cid=10332424901773702701",
-      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJqdNaaBVbwokRLTafYrQlZI8&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "description": "New York-style pizzeria",
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu0zzoEwZreEj9-M-tOs_0aDl2hQzJf9HNe-wnW9ZyuZ8ZRdrryRCymd5WFsorqFUxt9ye49H5wQfQHuJ2j14fKSjBvAL8uukh_WZlAO1gtQShhkuXxa44Wk3otkH5jPhmEdcp=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu0zzoEwZreEj9-M-tOs_0aDl2hQzJf9HNe-wnW9ZyuZ8ZRdrryRCymd5WFsorqFUxt9ye49H5wQfQHuJ2j14fKSjBvAL8uukh_WZlAO1gtQShhkuXxa44Wk3otkH5jPhmEdcp=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=12178872282548738491",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJj5R4TqhZwokRuxkrhtALBKk&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
+      "photos_link": null,
+      "posts_link": null,
+      "service_options": null
+    },
+    {
+      "title": "Andrea's Pizza",
+      "place_id": "ChIJQ9aamCFZwokRSQEkxQYj7yY",
+      "data_id": "0x89c25921989ad643:0x26ef2306c5240149",
+      "data_cid": "2805499604859355465",
+      "rank": 20,
+      "rating": 4.8,
+      "reviews_count": 193,
+      "price_level": null,
+      "type": "Pizza restaurant",
+      "types": [
+        "Pizza restaurant",
+        "Fast food restaurant",
+        "Pizza delivery",
+        "Pizza Takeout",
+        "Restaurant"
+      ],
+      "type_ids": [],
+      "extensions": [
+        {
+          "accessibility": [
+            "Wheelchair accessible parking lot"
+          ]
+        }
+      ],
+      "address": "Andrea's Pizza, 50 2nd Ave, New York, NY 10003",
+      "phone": "+16463988386",
+      "website": "https://www.andreaspizzanyc.com/",
+      "gps_coordinates": {
+        "lat": 40.7253615,
+        "lng": -73.989794
+      },
+      "open_state": "Open · Closes 12 AM",
+      "hours": "12 PM–12 AM",
+      "operating_hours": {
+        "monday": "12 PM–12 AM",
+        "tuesday": "12 PM–12 AM",
+        "wednesday": "12 PM–12 AM",
+        "thursday": "12 PM–12 AM",
+        "friday": "12 PM–2 AM",
+        "saturday": "12 PM–2 AM",
+        "sunday": "12–11 PM"
+      },
+      "description": null,
+      "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTcmvNFvFSVW4khdJP4EeSHG_3remzrHYxpLwncyLq__R84KUQCWsTz07qTI57tKzTVqY6jA-Q5mz-Qay1J2Wkr6f3BzF88zokd7jcTu1q_4F5zyxQ2klqVVKR4lKF8vw7I9B3-OtbJqQ=w400-h300-k-no",
+      "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTcmvNFvFSVW4khdJP4EeSHG_3remzrHYxpLwncyLq__R84KUQCWsTz07qTI57tKzTVqY6jA-Q5mz-Qay1J2Wkr6f3BzF88zokd7jcTu1q_4F5zyxQ2klqVVKR4lKF8vw7I9B3-OtbJqQ=w4032-h3024-k-no",
+      "google_maps_url": "https://maps.google.com/?cid=2805499604859355465",
+      "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJQ9aamCFZwokRSQEkxQYj7yY&q=pizza+in+New+York&authuser=0&hl=en&gl=US",
       "photos_link": null,
       "posts_link": null,
       "service_options": null
