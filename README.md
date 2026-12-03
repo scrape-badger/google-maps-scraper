@@ -21,6 +21,7 @@ A Google Maps scraper collects public business listings from Google Maps, such a
 ## Contents
 
 - [Quick start](#quick-start)
+- [Free CLI tool: Google Maps leads to CSV](#free-cli-tool-google-maps-leads-to-csv)
 - [Endpoints](#endpoints)
 - [Common parameters](#common-parameters)
 - [Examples by endpoint](#examples-by-endpoint)
@@ -98,6 +99,66 @@ console.log(JSON.stringify(await response.json(), null, 2));
 ```
 
 Every endpoint below has the same three versions in [`examples/`](examples/), and the real response it returned is in [`output-samples/`](output-samples/).
+
+## Free CLI tool: Google Maps leads to CSV
+
+`scrape.py` turns a Google Maps search into a lead list: one row per place with its name, category, rating, review count, phone, website, address, coordinates and Google Maps link. Keep only the places worth contacting with `--min-rating`, `--with-website` and `--with-phone`.
+
+```bash
+git clone https://github.com/scrape-badger/google-maps-scraper.git
+cd google-maps-scraper
+pip install -r requirements.txt
+export SCRAPEBADGER_API_KEY="your_api_key"
+python scrape.py "coffee shops in Austin, TX" --out leads.csv
+```
+
+More ways to run it:
+
+- `python scrape.py "dentists in Leeds" --gl gb --min-rating 4.5 --with-phone`: well-rated dentists in Leeds that list a phone number
+- `python scrape.py "gyms" --ll "@40.7580,-73.9855,15z" --with-website --out gyms.csv`: gyms around Times Square that have a website
+
+A real run, `python scrape.py "coffee shops in Austin, TX" --out cli-leads.csv`, saved 20 rows ([full CSV](output-samples/cli-leads.csv)). The first 5:
+
+| name | category | rating | reviews_count | phone | website |
+|---|---|---|---|---|---|
+| Epoch Coffee | Coffee shop | 4.5 | 2548 | +15124543762 | http://www.epochcoffee.com/ |
+| Cielito Lindo Cafe | Coffee shop | 4.8 | 64 |  |  |
+| Jo's Coffee – South Congress | Coffee shop | 4.4 | 2020 | +15128522300 | https://www.joscoffee.com/south-congress-jos |
+| Hometown Coffee - East Austin | Coffee shop | 4.9 | 96 |  | https://hometowncoffeecompany.com/ |
+| Terrible Love Coffee | Coffee shop | 4.9 | 437 |  | http://terriblelovecoffee.com/ |
+
+Each page of 20 places is one request. One request costs 20 credits. Failed requests are not billed, and `--out file.json` saves JSON instead of CSV.
+
+<details>
+<summary>All options (<code>python scrape.py --help</code>)</summary>
+
+```text
+usage: scrape.py [-h] [--pages PAGES] [--ll LL] [--gl GL] [--hl HL] [--min-rating MIN_RATING]
+                 [--with-website] [--with-phone] [--out OUT]
+                 query
+
+Scrape a Google Maps search to a lead list (CSV or JSON).
+
+positional arguments:
+  query                 what and where, e.g. "dentists in Leeds"
+
+options:
+  -h, --help            show this help message and exit
+  --pages PAGES         pages of 20 places to fetch (default 1)
+  --ll LL               search around a point instead of the place named in the query:
+                        "@lat,lng,zoomz", e.g. "@30.2672,-97.7431,14z"
+  --gl GL               country code for results (default us)
+  --hl HL               language code for results (default en)
+  --min-rating MIN_RATING
+                        keep places rated at least this, e.g. 4.5
+  --with-website        keep only places that list a website
+  --with-phone          keep only places that list a phone number
+  --out OUT             output file, .csv or .json (default leads.csv)
+
+Example: python scrape.py "coffee shops in Austin, TX" --out leads.csv
+```
+
+</details>
 
 ## Endpoints
 
