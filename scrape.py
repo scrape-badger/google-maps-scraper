@@ -115,9 +115,7 @@ def keep(args: argparse.Namespace, r: dict[str, Any]) -> bool:
         return False
     if args.with_website and not r["website"]:
         return False
-    if args.with_phone and not r["phone"]:
-        return False
-    return True
+    return not (args.with_phone and not r["phone"])
 
 
 async def scrape(args: argparse.Namespace, api_key: str) -> list[dict[str, Any]]:
@@ -161,8 +159,7 @@ def main() -> int:
     api_key = os.environ.get("SCRAPEBADGER_API_KEY")
     if not api_key:
         print(
-            "Set SCRAPEBADGER_API_KEY first. Get a free key (1,000 credits, no card) at "
-            "https://scrapebadger.com/auth/signup?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=google-maps-scraper",
+            "Set SCRAPEBADGER_API_KEY first. Get a free key (1,000 credits, no card) at https://scrapebadger.com/auth/signup?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=google-maps-scraper",
             file=sys.stderr,
         )
         return 2
