@@ -109,7 +109,7 @@ git clone https://github.com/scrape-badger/google-maps-scraper.git
 cd google-maps-scraper
 pip install -r requirements.txt
 export SCRAPEBADGER_API_KEY="your_api_key"
-python scrape.py "coffee shops in Austin, TX" --out leads.csv
+python scrape.py "coffee shops in Austin, TX" --pages 2 --out leads.csv
 ```
 
 More ways to run it:
@@ -117,7 +117,7 @@ More ways to run it:
 - `python scrape.py "dentists in Leeds" --gl gb --min-rating 4.5 --with-phone`: well-rated dentists in Leeds that list a phone number
 - `python scrape.py "gyms" --ll "@40.7580,-73.9855,15z" --with-website --out gyms.csv`: gyms around Times Square that have a website
 
-A real run, `python scrape.py "coffee shops in Austin, TX" --out cli-leads.csv`, saved 20 rows ([full CSV](output-samples/cli-leads.csv)). The first 5:
+A real run, `python scrape.py "coffee shops in Austin, TX" --pages 2 --out cli-leads.csv`, saved 40 rows ([full CSV](output-samples/cli-leads.csv)). The first 5:
 
 | name | category | rating | reviews_count | phone | website |
 |---|---|---|---|---|---|
